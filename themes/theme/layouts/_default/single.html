@@ -2,13 +2,13 @@
 
 <div>
   <article class="h-entry">
-    <header><h2>{{ .Title }}</h2>
-            
+    <header>
     {{ if not (eq .Type "page")  }}
-        <time class="dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+        <p><time class="dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
               {{ .Date.Format "Jan 2, 2006" }}
-            </time>
+            </time></p>
     {{ end }}
+    <h2>{{ .Title }}</h2>
     </header>
 
     {{ if .Params.callout }}

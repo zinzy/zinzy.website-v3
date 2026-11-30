@@ -1,6 +1,6 @@
 {{ define "main" }} {{ $posts := (where .Site.RegularPages "Type" "in" (slice
 "posts" "notes" "photos") ) }} {{ $sortedPosts := sort $posts "Date" "desc"}} {{
-$paginatePosts := .Paginate $sortedPosts 15 }}
+$paginatePosts := .Paginate $sortedPosts 6 }}
 
 <article class="h-entry">
   <div class="intro">
@@ -12,11 +12,11 @@ $paginatePosts := .Paginate $sortedPosts 15 }}
       {{ range $paginatePosts.Pages }}
       <li>
         <article>
-          <p><a href="{{ .RelPermalink }}" class="u-url">
+          <p> 
             <time class="dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
-              {{ .Date.Format "Jan 2, 2006" }}
+              <a href="{{ .RelPermalink }}" class="u-url">{{ .Date.Format "Jan 2, 2006" }}</a>
             </time>
-          </a></p>
+          </p>
           {{ if .Title }}
           <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
           {{ else }}{{ end }}
@@ -88,9 +88,10 @@ $paginatePosts := .Paginate $sortedPosts 15 }}
               {{ end }}
             </div>
 
-            {{ if .Title }} {{ .Summary }}
+            {{- partial "content_wikified" . -}}
+            <!-- {{ if .Title }} {{ .Summary }}
             <a href="{{ .RelPermalink }}">Read More...</a>
-            {{ else }} {{- partial "content_wikified" . -}} {{ end }}
+            {{ else }} {{- partial "content_wikified" . -}} {{ end }} -->
           </content>
         </article>
       </li>

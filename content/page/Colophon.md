@@ -23,7 +23,8 @@ I generally don't know people visit this space unless they tell me. The most hum
 - Is a [simple](https://anthonyhobday.com/books/simpledesign/), [motherfucking website](https://motherfuckingwebsite.com/), [a room](https://a-website-is-a-room.net/), [a home](https://nicochilla.com/my-website-as-a-home/); one [designed to last](https://jeffhuang.com/designed_to_last/)
 - Follows [brutalist web design principles](https://brutalist-web.design/)
 - Steers clear of how we [experience the web today](https://how-i-experience-web-today.com/)
-- Is [hosted green](https://www.thegreenwebfoundation.org/green-web-check/?url=https%3A%2F%2Fzinzy.website) and has been designed to minimise the energy consumption and CO2 emissions that result from navigating the Internet
+- Weighs less than [250KB](https://250kb.club/)
+- ~~Is [hosted green](https://www.thegreenwebfoundation.org/green-web-check/?url=https%3A%2F%2Fzinzy.website) and has been designed to minimise the energy consumption and CO2 emissions that result from navigating the Internet~~
 
 ### Technical details
 
