@@ -1,5 +1,5 @@
 {{ define "main" }} {{ $posts := (where .Site.RegularPages "Type" "in" (slice
-"posts" "notes" "photos") ) }} {{ $sortedPosts := sort $posts "Date" "desc"}} {{
+"posts" "notes" "photos" "likes") ) }} {{ $sortedPosts := sort $posts "Date" "desc"}} {{
 $paginatePosts := .Paginate $sortedPosts 6 }}
 
 <article class="h-entry">
