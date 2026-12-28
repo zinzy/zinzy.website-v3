@@ -1,12 +1,25 @@
 {{ define "main" }} {{ partial "back_link.html" .}} {{ $photos := sort (where
 .Site.RegularPages "Section" "photos") "Date" "desc" }}
+
+<article class="h-entry">
+  <div class="intro">
+    <p>{{ .Content }}</p>
+  </div>
+</article>
 <section class="photo-gallery">
   <ul class="photo-grid">
     {{ range $photos }} {{ $photo := index .Params.photo 0 }}
     <li>
+          <p> 
+            <time class="dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+              <a href="{{ .RelPermalink }}" class="u-url">{{ .Date.Format "Jan 2, 2006" }}</a>
+            </time>
+          </p>
       <a href="{{ .RelPermalink }}">
         <img src="{{ $photo.url }}" alt="{{ $photo.alt }}" loading="lazy" />
       </a>
+
+            {{- partial "content_wikified" . -}}
     </li>
     {{ end }}
   </ul>

@@ -1,5 +1,5 @@
 {{ define "main" }} {{ $posts := (where .Site.RegularPages "Type" "in" (slice
-"posts" "notes" "photos" "likes") ) }} {{ $sortedPosts := sort $posts "Date" "desc"}} {{
+"posts" "notes" "likes") ) }} {{ $sortedPosts := sort $posts "Date" "desc"}} {{
 $paginatePosts := .Paginate $sortedPosts 6 }}
 
 <article class="h-entry">
@@ -78,13 +78,6 @@ $paginatePosts := .Paginate $sortedPosts 6 }}
                   markdownify}} {{ else }} {{.Params.likeOf}} {{ end }}
                 </a>
               </p>
-              {{ end }}
-
-              {{ if .Params.photo}}
-                       {{ $post := . }}
-                {{ with index .Params.photo 0 }}
-                <a href="{{ $post.RelPermalink }}"><em>[img]: {{ .alt }}</em></a>
-                {{ end }}
               {{ end }}
             </div>
 

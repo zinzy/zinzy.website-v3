@@ -308,3 +308,13 @@ iframe.letterbird-embed .sheet {
   border: 1px solid black;
   border-radius: 5px;
 }
+
+ul.photo-grid {
+  margin: 0;
+  padding:0;
+  list-style-type: none;
+}
+
+ul.photo-grid li {
+  margin-bottom: 100px;
+}
