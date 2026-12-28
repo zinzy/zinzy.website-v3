@@ -1,6 +1,5 @@
 ---
-title: Photos
-slug: photos
+title: "Photos"
 ---
 
 Visual slices of life
