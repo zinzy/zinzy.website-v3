@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-us" class="scroll-smooth min-h-full"><head>
+<html lang="en-us" id="top"><head>
 	<meta name="generator" content="Hugo 0.121.2">
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -24,8 +24,7 @@
   <link rel="icon" type="image/svg+xml" href="https://emojicdn.elk.sh/👋🏽" />
   
 
-  <link rel="stylesheet" href="/src/output.css" />
-  
+  <link rel="stylesheet" href="/src/input.css" />
 
   
   <link rel="me" href="https://github.com/zinzy" />
@@ -33,16 +32,12 @@
   <link rel="me" href="mailto:zinzy@pm.me" />
 
   
-  <link rel="authorization_endpoint" href="https://indieauth.com/auth" />
-  <link rel="token_endpoint" href="https://tokens.indieauth.com/token" />
-  <link rel="micropub" href="https://micropub-zinzy.netlify.app/micropub" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="micropub" href="https://laurence.zinzy.website/micropub" />
   <link
-    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap"
-    rel="stylesheet"
+    rel="authorization_endpoint"
+    href="https://laurence.zinzy.website/auth"
   />
+  <link rel="token_endpoint" href="https://laurence.zinzy.website/auth/token" />
 
   
 
@@ -58,528 +53,335 @@
 
   
 </head>
-<div id="top" class="hidden scroll-smooth"></div>
-    <body class="px-5 min-h-full antialiased bg-white dark:bg-neutral-900 text-gray-950 dark:text-neutral-100" a="auto">
+<div id="top"></div>
+    <body a="auto">
          
 
 
-        <div class="container my-20"><header class="flex">
-  <div class="flex-none">
-    <a href="/"><img src="/img/avatar_small.jpg" class="w-16 rounded-xl hover:rotate-6 hover:transition-all"
-        alt="A person laughing with their eyes closed, Dutch landscape in the background" /></a>
+        <div><header id="header">
+  <p>
+    Hello, I'm Zinzy Waleson Geene, a diary-keeper + designer in Amsterdam.
+    Welcome to my <a href="/">home</a> on the Internet. Learn more
+    <a href="/about">about</a> me, and explore the
+    <a href="/sitemap">sitemap</a>.
+  </p>
+</header>
+<main aria-label="Content">   
+
+<article class="h-entry">
+  <div class="intro">
+    <p></p>
   </div>
-  <nav class="flex-1 flex items-center justify-end">
-    <ul class="">
-      
 
-      <li class="inline-block">
-        <a href="/" class="text-secondary">
-          Diary
-        </a>
-      </li>
+  <section class="posts"> 
+       
+        <article>
+          <p> 
+            <time class="dt-published" datetime="2023-08-27T10:43:45Z">
+              <a href="/2023/08/27/10/43/45/" class="u-url">Aug 27, 2023</a>
+            </time>
+          </p>
+          
 
-      <li class="inline-block">
-        <a href="/guestbook/" class="text-secondary">
-          Guestbook
-        </a>
-      </li>
+          <content class="e-content">
+            <div>
+              
+            </div>
+ 
 
-      <li class="inline-block">
-        <a href="/sitemap/" class="text-secondary">
-          Sitemap
-        </a>
-      </li>
-    </ul>
+
+
+
+
+
+
+
+
+
+<p>I&rsquo;ve updated some things around here over the weekend that I think are worth documenting. There are three major changes:</p>
+<ul>
+<li>Status update at the top of the page</li>
+<li>Content is now served through a submodule</li>
+<li>
+
+
+
+
+
+
+  
+  
+  
+
+
+  <a href="/blogroll" class="">Blogroll</a></li>
+</ul>
+<p>I love 
+
+
+
+
+
+
+  
+  
+  
+
+<a href="https://muan.co/" target="_blank" rel="noopener" class=" ↗'] ">Mu-An</a>&rsquo;s status update so much I had to have it for myself. I like the idea of fleeting messages, blurbs shouted into space, with no proper archive. I almost fool myself into thinking nobody will be able to hold me accountable for what I publish there, but we all know that&rsquo;s not true.</p>
+<p>I enjoy writing 
+
+
+
+
+
+
+  
+  
+  
+
+
+  <a href="Densely-linked%20content.md" class="">Densely-linked content</a>, and for this reason it&rsquo;s better for me to have all of my writing in a single space. My space of choice at the moment is 
+
+
+
+
+
+
+  
+  
+  
+
+
+  <a href="Obsidian.md" class="">Obsidian</a>, and thanks to 
+
+
+
+
+
+
+  
+  
+  
+
+<a href="https://github.com/ObsidianPublisher/obsidian-github-publisher" target="_blank" rel="noopener" class=" ↗'] ">Github Publisher</a>, an Obsidian plugin, and Tania Rascia&rsquo;s 
+
+
+
+
+
+
+  
+  
+  
+
+<a href="https://www.taniarascia.com/git-submodules-private-content/" target="_blank" rel="noopener" class=" ↗'] ">sweet writeup on submodules</a>, I now technically don&rsquo;t have to be in my code base to publish content anymore.</p>
+<p>I&rsquo;ve taking the liberty of hacking together the most obscene of deployment strategies: every time I update my status, Netlify builds my site and checks the latest updates of the submodule, publishing any new notes, posts, or pages in the process. I am not ashamed.</p>
+
+          </content>
+        </article> 
+       
+        <article>
+          <p> 
+            <time class="dt-published" datetime="2023-08-25T14:29:32Z">
+              <a href="/2023/08/25/14/29/32/" class="u-url">Aug 25, 2023</a>
+            </time>
+          </p>
+          
+
+          <content class="e-content">
+            <div>
+              
+            </div>
+ 
+
+
+
+
+
+
+
+
+
+
+<p>&ldquo;She got there at 10 a.m. but already the lights and the music conjured a perpetual afternoon.&rdquo; From Emma Cline&rsquo;s story &ldquo;Los Angeles&rdquo;.</p>
+
+          </content>
+        </article> 
+       
+        <article>
+          <p> 
+            <time class="dt-published" datetime="2023-08-25T14:22:55Z">
+              <a href="/2023/08/25/14/22/55/" class="u-url">Aug 25, 2023</a>
+            </time>
+          </p>
+          
+
+          <content class="e-content">
+            <div>
+              
+            </div>
+ 
+
+
+
+
+
+
+
+
+
+
+<p>It&rsquo;s interesting how &ldquo;Barbie&rdquo; is ages nine and older the way I used to watch &ldquo;South Park&rdquo; as a 11-year-old.</p>
+
+          </content>
+        </article> 
+       
+        <article>
+          <p> 
+            <time class="dt-published" datetime="2023-08-25T07:21:07Z">
+              <a href="/2023/08/25/07/21/07/" class="u-url">Aug 25, 2023</a>
+            </time>
+          </p>
+          
+
+          <content class="e-content">
+            <div>
+              
+            </div>
+ 
+
+
+
+
+
+
+
+
+
+
+<p>I had been enjoying both iOS apps Dwell and Abide for the way they integrated with my spiritual practice, but it&rsquo;s disheartening to find out they both skipped the trial and billed me €40+.</p>
+
+          </content>
+        </article> 
+       
+        <article>
+          <p> 
+            <time class="dt-published" datetime="2023-08-24T22:59:06Z">
+              <a href="/2023/08/24/22/59/06/" class="u-url">Aug 24, 2023</a>
+            </time>
+          </p>
+          
+
+          <content class="e-content">
+            <div>
+              
+            </div>
+ 
+
+
+
+
+
+
+
+
+
+
+<p>All the teachers around me are slowly getting nervous anticipating the start of the new school year. Anja&rsquo;s taking her anger out on the pottery wheel. I can smell the freshly-sharpened pencils from here. Or perhaps it&rsquo;s just the August rain, wrinkling the foreheads of sun lovers, creating warm puddles on the pavement, telling us it went by in a blink.</p>
+
+          </content>
+        </article> 
+       
+        <article>
+          <p> 
+            <time class="dt-published" datetime="2023-08-24T22:50:30Z">
+              <a href="/2023/08/24/22/50/30/" class="u-url">Aug 24, 2023</a>
+            </time>
+          </p>
+          
+
+          <content class="e-content">
+            <div>
+              
+              <p class="h-cite u-like-of">
+                Liked
+                <a href="https://derekkedziora.com/notes/20230824192215" class="text-url" target="_blank">
+                   https://derekkedziora.com/notes/20230824192215 
+                </a>
+              </p>
+              
+            </div>
+ 
+
+
+
+
+
+
+
+
+
+
+
+          </content>
+        </article> 
+       
+  </section>
+</article>
+
+
+<footer>
+  <nav class="pagination" role="navigation">
+  
+  <a class="newer" href="/page/40/">Newer</a>
+   | 
+  
+  <a class="older" href="/page/42/">Older</a>
+  
   </nav>
-
-</header><main class="my-20" aria-label="Content">
-                
-                        
-
-<section class="">
-  <ul class="">
-    
-    <li class="mb-28">
-      <div class="">
-        <header class="mb-5">
-
-          
-
-          
-          <time
-            class="font-normal dt-published block text-secondary"
-            datetime="2023-04-25 00:00:00 &#43;0000 UTC"
-          >
-            <a href="https://zinzy.website/2023/04/25/makers-marks-for-kings-day/"
-              >Apr 25, 2023</a
-            >
-          </time>
-           
-          <h2 class="p-name mt-0 mb-0">
-            <a class="u-url" href="https://zinzy.website/2023/04/25/makers-marks-for-kings-day/">Maker&#39;s marks for King&#39;s Day</a>
-          </h2>
-          
-
-          <div class="u-author h-card hidden">
-            <img src="/img/avatar.jpg" class="u-photo" />
-            <a href="/" class="u-url p-name">Zinzy Waleson Geene</a>
-          </div>
-        </header>
-
-        <content class="e-content prose dark:prose-invert">
-          <div class="mt-5">
-            
-          </div>
-          
-
-          <div class="summary">
-              
-            
-            
-
-  <p>It&rsquo;s late in the morning and I&rsquo;m on my way to Gerimedica, the company&rsquo;s I&rsquo;m excited to be joining in May, which is next week already. I&rsquo;m on my bike listening to an American podcast about the history of Dutch anarchist cycling culture.<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> The scene could only be more Dutch if I had a frying pan with bitterballen on the back of my bike.</p>
-
-            
-            <div class="not-prose flex justify-end mt-5">
-              <a href="https://zinzy.website/2023/04/25/makers-marks-for-kings-day/" class="button group">Keep reading <span class="transition-all inline-block ml-2 group-hover:rotate-12">→</span></a>
-            </div>
-            
-          </div>
-        </content>
-      </div>
-    </li>
-    
-    <li class="mb-28">
-      <div class="">
-        <header class="mb-5">
-
-          
-
-          
-          <time
-            class="font-normal dt-published block text-secondary"
-            datetime="2023-04-23 20:10:35 &#43;0000 UTC"
-          >
-            <a href="https://zinzy.website/2023/04/23/20/10/35/"
-              >Apr 23, 2023</a
-            >
-          </time>
-           
-
-          <div class="u-author h-card hidden">
-            <img src="/img/avatar.jpg" class="u-photo" />
-            <a href="/" class="u-url p-name">Zinzy Waleson Geene</a>
-          </div>
-        </header>
-
-        <content class="e-content prose dark:prose-invert">
-          <div class="mt-5">
-            
-          </div>
-          
-
-          <div class="summary">
-             <p>Enjoying Sunday night dinner with Anja and my father-in-law. As of recent, we’ve been experimenting with taking it down a notch, food-wise. Rather than wowing guests with eight hours of cooking time, we now feel much more comfortable cooking a few dishing and ordering stuff we love. Today, our Middle Eastern menu was complemented by dishes from D&amp;A.</p>
- 
-          </div>
-        </content>
-      </div>
-    </li>
-    
-    <li class="mb-28">
-      <div class="">
-        <header class="mb-5">
-
-          
-
-          
-          <time
-            class="font-normal dt-published block text-secondary"
-            datetime="2023-04-22 18:31:07 &#43;0000 UTC"
-          >
-            <a href="https://zinzy.website/2023/04/22/18/31/07/"
-              >Apr 22, 2023</a
-            >
-          </time>
-           
-
-          <div class="u-author h-card hidden">
-            <img src="/img/avatar.jpg" class="u-photo" />
-            <a href="/" class="u-url p-name">Zinzy Waleson Geene</a>
-          </div>
-        </header>
-
-        <content class="e-content prose dark:prose-invert">
-          <div class="mt-5">
-            
-          </div>
-          
-
-          <div class="summary">
-             <p>One skill I’m pleased to have been cultivating these past few years is giving myself a permission slip to rest. I just woke up from a two-hour nap and boy, the world is a new place. Anja clearly remembers the dragon I would turn into whenever I was in need of a nap or just waking up from one. As though I would need to punish myself for having taking a break. Now, it’s a mere drop in an ocean of post-nap ecstasy for me.</p>
- 
-          </div>
-        </content>
-      </div>
-    </li>
-    
-    <li class="mb-28">
-      <div class="">
-        <header class="mb-5">
-
-          
-
-          
-          <time
-            class="font-normal dt-published block text-secondary"
-            datetime="2023-04-22 10:57:23 &#43;0000 UTC"
-          >
-            <a href="https://zinzy.website/2023/04/22/10/57/23/"
-              >Apr 22, 2023</a
-            >
-          </time>
-           
-
-          <div class="u-author h-card hidden">
-            <img src="/img/avatar.jpg" class="u-photo" />
-            <a href="/" class="u-url p-name">Zinzy Waleson Geene</a>
-          </div>
-        </header>
-
-        <content class="e-content prose dark:prose-invert">
-          <div class="mt-5">
-            
-          </div>
-          
-
-          <div class="summary">
-             <p>I’m now writing these notes using an Apple Shortcut (as inspired by 
-
-
-
-
-
-
-  
-  
+</footer>
   
 
-<a href="https://muan.co" target="_blank" rel="noopener" class=" after:content-[' ↗'] ">Mu-An</a>. It’s a great way to publish IndieWeb content without having to do any special magic. Setting up this posting strategy has helped me evaluate how I handle notes on this website. My writing often contains short, daily reflections, but it may be worthwhile to move that to this section. Then I can reserve the writing area for longer-form content. 
 
-
-
-
-
-
-  
-  
-  
-
-<a href="https://derekkedziora.com" target="_blank" rel="noopener" class=" after:content-[' ↗'] ">Derek Kedziora</a> is great at that, maybe I’ll see if I can be, too.</p>
- 
-          </div>
-        </content>
-      </div>
-    </li>
-    
-    <li class="mb-28">
-      <div class="">
-        <header class="mb-5">
-
-          
-
-          
-          <time
-            class="font-normal dt-published block text-secondary"
-            datetime="2023-04-17 00:00:00 &#43;0000 UTC"
-          >
-            <a href="https://zinzy.website/2023/04/17/come-back-to-chigaco/"
-              >Apr 17, 2023</a
-            >
-          </time>
-           
-          <h2 class="p-name mt-0 mb-0">
-            <a class="u-url" href="https://zinzy.website/2023/04/17/come-back-to-chigaco/">Come back to Chigaco</a>
-          </h2>
-          
-
-          <div class="u-author h-card hidden">
-            <img src="/img/avatar.jpg" class="u-photo" />
-            <a href="/" class="u-url p-name">Zinzy Waleson Geene</a>
-          </div>
-        </header>
-
-        <content class="e-content prose dark:prose-invert">
-          <div class="mt-5">
-            
-          </div>
-          
-
-          <div class="summary">
-              
-            
-            
-
-  <p>Spring is here, I think? I spend the afternoon in the park with ex-colleague-turned-friend Susan, who is celebrating landing a new and challenging job. There&rsquo;s a boy in the park who&rsquo;s walking around barefoot. Later we see him on a slack line. I like this scene; it tells me that summer is almost upon us.</p>
-
-            
-            <div class="not-prose flex justify-end mt-5">
-              <a href="https://zinzy.website/2023/04/17/come-back-to-chigaco/" class="button group">Keep reading <span class="transition-all inline-block ml-2 group-hover:rotate-12">→</span></a>
-            </div>
-            
-          </div>
-        </content>
-      </div>
-    </li>
-    
-    <li class="mb-28">
-      <div class="">
-        <header class="mb-5">
-
-          
-
-          
-          <time
-            class="font-normal dt-published block text-secondary"
-            datetime="2023-04-16 00:00:00 &#43;0000 UTC"
-          >
-            <a href="https://zinzy.website/2023/04/16/anjas-ceramics-course/"
-              >Apr 16, 2023</a
-            >
-          </time>
-           
-          <h2 class="p-name mt-0 mb-0">
-            <a class="u-url" href="https://zinzy.website/2023/04/16/anjas-ceramics-course/">Anja&#39;s ceramics course</a>
-          </h2>
-          
-
-          <div class="u-author h-card hidden">
-            <img src="/img/avatar.jpg" class="u-photo" />
-            <a href="/" class="u-url p-name">Zinzy Waleson Geene</a>
-          </div>
-        </header>
-
-        <content class="e-content prose dark:prose-invert">
-          <div class="mt-5">
-            
-          </div>
-          
-
-          <div class="summary">
-              
-            
-            
-
-  <p>Today, Lemonade and I visited 
-
-
-
-
-
-
-  
-  
-  
-
-<a href="https://www.studiopansa.com/studio-pansa-amstel" target="_blank" rel="noopener" class=" after:content-[' ↗'] ">Studio Pansa Amstel</a>, where Anja has spent the last seven Sundays learning how to work a ceramics wheel. It&rsquo;s quite the adventure for her, and I love seeing her dive into a new field that&rsquo;s so different from her day-to-day life and work. Their motto is &ldquo;dirty hands, clear mind&rdquo;, and that certainly seems to be the case for Anja.</p>
-
-            
-            <div class="not-prose flex justify-end mt-5">
-              <a href="https://zinzy.website/2023/04/16/anjas-ceramics-course/" class="button group">Keep reading <span class="transition-all inline-block ml-2 group-hover:rotate-12">→</span></a>
-            </div>
-            
-          </div>
-        </content>
-      </div>
-    </li>
-    
-    <li class="mb-28">
-      <div class="">
-        <header class="mb-5">
-
-          
-
-          
-          <time
-            class="font-normal dt-published block text-secondary"
-            datetime="2023-04-11 00:00:00 &#43;0000 UTC"
-          >
-            <a href="https://zinzy.website/2023/04/11/meeting-yana-and-dj/"
-              >Apr 11, 2023</a
-            >
-          </time>
-           
-          <h2 class="p-name mt-0 mb-0">
-            <a class="u-url" href="https://zinzy.website/2023/04/11/meeting-yana-and-dj/">Meeting Yana and DJ</a>
-          </h2>
-          
-
-          <div class="u-author h-card hidden">
-            <img src="/img/avatar.jpg" class="u-photo" />
-            <a href="/" class="u-url p-name">Zinzy Waleson Geene</a>
-          </div>
-        </header>
-
-        <content class="e-content prose dark:prose-invert">
-          <div class="mt-5">
-            
-          </div>
-          
-
-          <div class="summary">
-              
-            
-            
-
-  <p>What I love most about today&rsquo;s snapshot is the despair I can see in Lemonade&rsquo;s eyes even when her entire body is a background blur. DJ is a calm 12-year-old dog, and Lemonade was thrilled to see another dog in our home for the first time, but her energy level was high enough that I eventually brought her back to her crate. It was right in time, too, because the afternoon light filling the living room made for a nice little portrait.</p>
-
-            
-            <div class="not-prose flex justify-end mt-5">
-              <a href="https://zinzy.website/2023/04/11/meeting-yana-and-dj/" class="button group">Keep reading <span class="transition-all inline-block ml-2 group-hover:rotate-12">→</span></a>
-            </div>
-            
-          </div>
-        </content>
-      </div>
-    </li>
-    
-  </ul>
-</section>
-
-<div class="pagination flex justify-between items-center">
-  
-  
-  <a
-    href="/page/40/"
-    class="text-gray-500 dark:text-neutral-500 w-10 h-10 inline-flex items-center justify-center rounded-md border hover:border-gray-100 hover:bg-gray-100 dark:bg-neutral-800 dark:border-neutral-800 dark:hover:bg-neutral-700 dark:hover:border-neutral-700 dark:hover:text-neutral-300 transition-all;"
-    >←</a
-  >
-  
-
-  
-  <span class="text-secondary"
-    >41 of 56</span
-  >
-
-  
-  
-  <a
-    href="/page/42/"
-    class="text-gray-500 w-10 h-10 inline-flex items-center justify-center rounded-md border hover:border-gray-100 hover:bg-gray-100 dark:bg-neutral-800 dark:border-neutral-800 dark:hover:bg-neutral-700 dark:hover:border-neutral-700 dark:hover:text-neutral-300 transition-all;"
-    >→</a
-  >
-  
-</div>
- 
             </main>
  
 
             
          
  
-        </div><footer class="px-3 pb-5">
-  <p class="hidden">
-    <span class="h-card">
-      <span class="hidden p-honorific-prefix">Mx.</span>
-      <span class="p-given-name">Zinzy</span>
-      <span class="p-family-name">Waleson Geene</span>,
-      <span class="hidden p-nickname">Zinzy</span>
-      <span class="hidden u-photo"
-        ><img src="/img/avatar.jpg" alt="Zinzy's photo"
-      /></span>
-      <span class="hidden u-url">https://zinzy.website</span>
+        </div><footer id="footer">
+  <ul class="h-card hidden">
+    <li class="p-name">
+      <a class="u-url u-uid text-primary" href="/">
+        <span>
+          <span class="p-given-name">Zinzy</span>
+          <span class="p-family-name">Waleson Geene</span>
+        </span>
+      </a>
+    </li>
+    <li class="u-photo">
+      <img src="/img/avatar.jpg" alt="Portrait of Zinzy Waleson Geene" />
+    </li>
+    <li class="p-nickname">Zinzatron</li>
+    <li class="p-org">Gerimedica</li>
+    <li class="p-job-title">Principal Designer</li>
+    <li class="p-role">Principal Designer of healthcare software</li>
+    <li class="p-locality">Amsterdam</li>
+    <li class="p-region">North Holland</li>
+    <li class="p-country-name">The Netherlands</li>
+    <li class="p-note">Advocate for the small, open, indie, cozy web</li>
+    <li class="p-category">Designer</li>
+    <li class="p-gender-identity">Non-binary</li>
+    <li class="u-sound">ZIN-zee WHALE-son GHEE-n</li>
+  </ul>
 
-      a
-
-      <span class="lowercase p-category"
-        >Diary-keeper, designer, and community builder</span
-      >
-
-      from
-      <span class="p-adr">
-        <span class="p-locality">Amsterdam</span>
-        <span class="hidden p-country-name">The Netherlands</span>
-      </span>
-
-      <span class="lowercase p-note">Making tools for people at work</span>.
-
-      <span class="hidden p-org h-card">
-        <span class="p-name">Gerimedica</span>
-        <span class="u-url">https://gerimedica.nl</span>
-      </span>
-
-      <span class="hidden p-job-title">Principal Designer</span>
-
-      <span class="hidden p-gender-identity">Non-binary</span></span
-    >
-  </p>
-
-  <div class="flex justify-between mt-5">
-    <ul class="leading-7 space-x-4">
-      <li class="inline-block"><a href="/#top">Top ↑</a></li>
-      <li class="inline-block"><a href="/follow">Follow</a></li>
-      <li class="inline-block">
-        <a href="https://xn--sr8hvo.ws/previous">←</a>
-        🕸💍
-        <a href="https://xn--sr8hvo.ws/next">→</a>
-      </li>
-
-      
-      
+  <div>
+    <ul>
+      <li><a href="#top">Top ↑</a></li>
+      <li><a href="/follow">Follow</a></li>
     </ul>
-    <a
-      href="https://webring.xxiivv.com/#zinzy"
-      target="_blank"
-      rel="noopener"
-      class="webring-xxiivv border-0 grid content-center"
-      aria-label="xxiivv webring"
-    >
-      <svg
-        class="h-5 w-5"
-        viewBox="0 0 33 30"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        <g clip-path="url(#clip0_2_7)">
-          <path
-            d="M23.9283 23C24.9891 21.1625 25.2766 18.9789 24.7275 16.9294C24.1783 14.88 22.8375 13.1326 21 12.0717C19.1625 11.0109 16.9789 10.7234 14.9294 11.2726C12.88 11.8217 11.1326 13.1625 10.0717 15L3.40507 26.5471M10.0717 23C10.597 23.9098 11.2964 24.7073 12.1299 25.3469C12.9633 25.9864 13.9146 26.4555 14.9294 26.7275C15.9442 26.9994 17.0026 27.0687 18.0442 26.9316C19.0858 26.7945 20.0902 26.4536 21 25.9283C21.9098 25.403 22.7073 24.7036 23.3469 23.8702C23.9864 23.0367 24.4555 22.0854 24.7275 21.0706C24.9994 20.0558 25.0687 18.9974 24.9316 17.9558C24.7945 16.9142 24.4536 15.9098 23.9283 15L17.2616 3.45294M17 11C14.8783 11 12.8434 11.8429 11.3431 13.3432C9.84286 14.8434 9 16.8783 9 19C9 21.1217 9.84286 23.1566 11.3431 24.6569C12.8434 26.1572 14.8783 27 17 27H30.3333"
-            class="stroke-neutral-950 group-hover:stroke-zinc-600 dark:stroke-zinc-50 dark:hover:stroke-zinc-200 dark:group-hover:stroke-zinc-300"
-            stroke-width="3"
-            stroke-linecap="square"
-          />
-        </g>
-        <defs>
-          <clipPath id="clip0_2_7">
-            <rect width="33" height="30" />
-          </clipPath>
-        </defs>
-      </svg>
-    </a>
   </div>
 </footer>
-<ul class="h-card hidden">
-            <li class="p-name">
-                <a class="u-url u-uid text-primary font-medium" href="/">
-                    <span class="">
-                      <span class="p-given-name">Zinzy</span>
-                      <span class="p-family-name">Waleson Geene</span>
-                    </span>
-                </a>
-            </li>
-            <li class="u-photo"><img src="/img/avatar.jpg" alt="Portrait of Zinzy Waleson Geene"></li>
-            <li class="p-nickname">Zinzatron</li>
-            <li class="p-org">Gerimedica</li>
-            <li class="p-job-title">Senior Product Designer</li>
-            <li class="p-role">Enterprise SaaS designer of healthcare software</li>
-            <li class="p-locality">Amsterdam</li>
-            <li class="p-region">North Holland</li>
-            <li class="p-country-name">The Netherlands</li>
-            <li class="p-note">Advocate for the small, open, indie, cozy web</li>
-            <li class="p-category">Designer</li>
-            <li class="p-gender-identity">Non-binary</li>
-            <li class="u-sound">ZIN-zee WHALE-son GHEE-n</li>
-        </ul>
-  
-        <script src="/src/site.js"></script>
+<script src="/src/site.js"></script>
     </body>
 </html>

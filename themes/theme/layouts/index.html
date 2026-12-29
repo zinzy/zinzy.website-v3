@@ -7,10 +7,8 @@ $paginatePosts := .Paginate $sortedPosts 6 }}
     <p>{{ .Content }}</p>
   </div>
 
-  <section class="posts">
-    <ul>
-      {{ range $paginatePosts.Pages }}
-      <li>
+  <section class="posts"> 
+      {{ range $paginatePosts.Pages }} 
         <article>
           <p> 
             <time class="dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
@@ -86,15 +84,14 @@ $paginatePosts := .Paginate $sortedPosts 6 }}
             <a href="{{ .RelPermalink }}">Read More...</a>
             {{ else }} {{- partial "content_wikified" . -}} {{ end }} -->
           </content>
-        </article>
-      </li>
-      {{ end }}
-    </ul>
+        </article> 
+      {{ end }} 
   </section>
 </article>
 
 {{ if gt $paginatePosts.TotalPages 1 }}
-<nav class="pagination" role="navigation">
+<footer>
+  <nav class="pagination" role="navigation">
   {{ if $paginatePosts.HasPrev }}
   <a class="newer" href="{{ $paginatePosts.Prev.URL }}">Newer</a>
   {{ else }}
@@ -106,6 +103,7 @@ $paginatePosts := .Paginate $sortedPosts 6 }}
   <span class="older disabled">Older</span> 
   {{ end}}
   </nav>
+</footer>
   {{ end}}
 
 {{ end }}
