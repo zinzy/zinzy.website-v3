@@ -25,6 +25,7 @@ a {
   &:hover {
     text-decoration: underline;
   }
+  &:visited { color: blue }
 }
 
 article {
