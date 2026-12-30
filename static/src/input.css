@@ -11,13 +11,17 @@ body {
   }
 }
 
-h1, h2, h3, h4, h5, h6, time { 
+h1, h2, h3, h4, h5, h6, time, .grid { 
   font-weight: normal;
+  font-family: sans-serif;
+  /* text-transform: uppercase; */
+  letter-spacing: 0.2rem;
 }
 
 
 a {
-  &:visited { color: blue }
+  color: black;
+  &:visited { color: black }
 }
 
 section,article {
@@ -37,3 +41,44 @@ img, video {
 footer {
   margin-top: 50px;
 }
+
+/* The Grid Container */
+.grid {
+  font-size: 0.8rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+@media screen and (min-width: 1200px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.grid li {
+  height: 100%;
+}
+
+.grid li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 120px;
+  border: 1px solid black;
+  text-align: center;
+  text-decoration: none;
+  position: relative;
+}
+
+.grid li a:hover {
+  box-shadow: -3px 3px 0px 0px rgba(0,0,0,1);
+ transform: perspective(200px) rotate3D(0, 1, 0, 5deg);
+  transition: transform 0.1s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+    
+     
