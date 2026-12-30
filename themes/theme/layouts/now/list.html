@@ -1,27 +1,26 @@
 {{ define "main" }} {{ partial "back_link.html" .}}
 
-<div>
+<section>
   <header>
     <h2>Now</h2>
     {{ .Content }}
   </header>
+  <!-- {{ $postsDefault := where .Site.RegularPages "Type" "posts" }} -->
 
-  <section class="posts">
-    <!-- {{ $postsDefault := where .Site.RegularPages "Type" "posts" }} -->
+  {{ range (where .Site.RegularPages "Type" "now") }}
+  <article>
+    <div>
+      <time
+        >{{ .Date | time.Format site.Params.theme_config.date_format_monthly
+        }}</time
+      >
+    </div>
 
-    <ul>
-      {{ range (where .Site.RegularPages "Type" "now") }}
-      <li>
-        <div>
-          {{ .Date | time.Format site.Params.theme_config.date_format_monthly }}
-        </div>
+    <content> {{ .Content }} </content>
+  </article>
+  {{ end }}
 
-        <content> {{ .Content }} </content>
-      </li>
-      {{ end }}
-    </ul>
-
-    <!-- 
+  <!-- 
     <ul>
 
 
@@ -39,6 +38,5 @@
       </li>
       {{ end }}
     </ul> -->
-  </section>
-</div>
+</section>
 {{ end }}

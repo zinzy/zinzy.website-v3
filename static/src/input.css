@@ -4,8 +4,11 @@ html {
 
 body {
   max-width: 600px;
-  margin: 50px;
+  margin: 20px;
   line-height: 1.5;
+  @media screen and (min-width: 768px) {
+  margin: 50px;
+  }
 }
 
 h1, h2, h3, h4, h5, h6, time { 
@@ -17,7 +20,7 @@ a {
   &:visited { color: blue }
 }
 
-article {
+section,article {
   margin-top: 50px;
 }
 
