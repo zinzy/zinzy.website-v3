@@ -1,6 +1,7 @@
 ---
 title: Checklist
 layout: checklist
+draft: true
 description: "Things I (hope to) have on my site"
 ---
 

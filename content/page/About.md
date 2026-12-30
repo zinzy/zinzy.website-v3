@@ -3,9 +3,15 @@ title: About
 slug: about
 ---
 
-![Here I am with my daughters enjoying the October winds of the country's finest province, Zeeland](/img/photos/2025-10-02-18-33-13.jpeg)
+{{< rawhtml >}}
 
-Hello, and welcome to my personal website. My name is Zinzy Waleson Geene, and you've reached my home on the Internet. It is an online diary; a scavenger hunt of unfinished thoughts, polished ideas, and snapshots in various formats.
+  <ul class="portraits">
+    <li><img src="/img/zinzy-1.jpg" alt=""></li>
+    <li><img src="/img/zinzy-2.jpg" alt=""></li>
+  </ul>
+{{< /rawhtml >}}
+
+Hello, and welcome to my personal website. I'm Zinzy, and you've reached the quiet street on the Internet I call home. This is an online diary; a scavenger hunt of unfinished thoughts, polished ideas, and snapshots in various formats.
 
 I'm a diary-keeper, music maker, 5Rhythms dancer, zazen practitioner, and design researcher living and working in [Amsterdam](/garden/amsterdam). I studied comparative literature and a little bit of theology, and found my way into the tech industry twenty years ago. Since then, I've worked across engineering, product management, research, and design. I'm specialised in making intricate software that people use at work.
 

@@ -17,6 +17,7 @@ If I'm honest, what I love most about personal websites are the unassuming, refl
 
 ### People I know in real life
 
+- [Adi Ron](https://www.adiron.me/) is a fellow UXer I met at [HTML Day 2026](/2026/08/08/that-was-html-day-2026-amsterdam-edition/). I like his web experiments and holiday-related projects.
 - [Anja Waleson](https://anjawaleson.notion.site/Anja-Waleson-0182c8df804b4b12ab6e70b5b5795a55): My partner, an educator and potter, keeps a lovely public Notion page listing some of her educational tools, university writing, favorite reads, films, podcasts, and more.
 - [Annelie Wambeek](https://www.anneliewambeek.com): My dear friend Annelie is a trainer, facilitator, and speaker on diversity, inclusion, and belonging. It has been an amazing journey watching her build a business.
 - [John D. Boy](https://www.jboy.space): John is a neighborhood pal, and an academic working in sociology, who hired me to give a talk on ethnographic studies in technology.

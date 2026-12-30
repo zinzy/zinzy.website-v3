@@ -13,9 +13,6 @@ body {
 
 h1, h2, h3, h4, h5, h6, time, .grid { 
   font-weight: normal;
-  font-family: sans-serif;
-  /* text-transform: uppercase; */
-  letter-spacing: 0.2rem;
 }
 
 
@@ -44,7 +41,6 @@ footer {
 
 /* The Grid Container */
 .grid {
-  font-size: 0.8rem;
   list-style: none;
   padding: 0;
   margin: 0;
@@ -76,9 +72,19 @@ footer {
 }
 
 .grid li a:hover {
-  box-shadow: -3px 3px 0px 0px rgba(0,0,0,1);
- transform: perspective(200px) rotate3D(0, 1, 0, 5deg);
+  box-shadow: 0px 5px 0px -3px rgba(0,0,0,1);
+  transform: perspective(200px) rotate3D(0, 0, 1, 2deg);
   transition: transform 0.1s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portraits {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
 }
     
      

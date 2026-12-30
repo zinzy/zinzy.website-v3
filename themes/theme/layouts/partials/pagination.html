@@ -1,16 +1,9 @@
-<div class="pagination">
+<footer>
   <!-- Prev -->
   {{ if .Paginator.HasPrev }}
-  <a
-    href="{{ .Paginator.Prev.URL }}"
-   
-    >←</a
-  >
+  <a href="{{ .Paginator.Prev.URL }}">←</a>
   {{ else }}
-  <span
-   
-    >←</span
-  >
+  <span>←</span>
   {{ end }}
 
   <!-- Current page -->
@@ -20,15 +13,8 @@
 
   <!-- Next -->
   {{ if .Paginator.HasNext }}
-  <a
-    href="{{ .Paginator.Next.URL }}"
-   
-    >→</a
-  >
+  <a href="{{ .Paginator.Next.URL }}">→</a>
   {{ else }}
-  <span
-   
-    >→</span
-  >
+  <span>→</span>
   {{ end }}
-</div>
+</footer>

@@ -1,38 +1,29 @@
 {{ define "main" }} {{ partial "back_link.html" .}}
 
-<div>
+<section>
   <header>
     <h2>{{ .Title }}</h2>
     {{ .Content }}
   </header>
 
-  <section>
-    <!-- {{ $postsDefault := where .Site.RegularPages "Type" "posts" }} -->
-    {{ range (where .Site.RegularPages "Type" "in" (slice "posts")).GroupByDate
-    "2006" }}
+  <!-- {{ $postsDefault := where .Site.RegularPages "Type" "posts" }} -->
+  {{ range (where .Site.RegularPages "Type" "in" (slice "posts")).GroupByDate
+  "2006" }}
 
-    <ul>
-      <li>
-        <h3>{{ .Key }}</h3>
-        <ul
-         
-        >
-          {{ range .Pages }}
-          <li>
-            <!-- <span class="date">{{ .Date.Format (.Site.Params.dateFormat | default "January 2, 2006" ) }}</span> -->
-            <a
-             
-              href="{{ .Params.externalLink | default .RelPermalink }}"
-              >{{ .Title }}</a
-            >
-          </li>
-          {{- end -}}
-        </ul>
-      </li>
-    </ul>
+  <h3>{{ .Key }}</h3>
+  <ul>
+    {{ range .Pages }}
+    <li>
+      <!-- <span class="date">{{ .Date.Format (.Site.Params.dateFormat | default "January 2, 2006" ) }}</span> -->
+      <a href="{{ .Params.externalLink | default .RelPermalink }}"
+        >{{ .Title }}</a
+      >
+    </li>
+    {{- end -}}
+  </ul>
 
-    {{ end }}
-    <!-- 
+  {{ end }}
+  <!-- 
     <ul>
 
 
@@ -50,7 +41,6 @@
       </li>
       {{ end }}
     </ul> -->
-  </section>
-</div>
+</section>
 
 {{ end }}
