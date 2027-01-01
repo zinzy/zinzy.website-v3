@@ -2,10 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://zinzy.website/photos/2026-12-28-12-23-24/</loc>
-    <lastmod>2026-12-28T12:23:24+00:00</lastmod>
-  </url><url>
     <loc>https://zinzy.website/</loc>
+    <lastmod>2026-12-31T08:08:03+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/posts/</loc>
+    <lastmod>2026-12-31T08:08:03+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/2026/12/31/that-was-2026/</loc>
+    <lastmod>2026-12-31T08:08:03+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/2026/12/30/20/22/52/</loc>
+    <lastmod>2026-12-30T20:22:52+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/notes/</loc>
+    <lastmod>2026-12-30T20:22:52+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/2026/12/30/05/35/03/</loc>
+    <lastmod>2026-12-30T05:35:03+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/2026/12/29/22/19/22/</loc>
+    <lastmod>2026-12-29T22:19:22+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/photos/2026-12-28-12-23-24/</loc>
     <lastmod>2026-12-28T12:23:24+00:00</lastmod>
   </url><url>
     <loc>https://zinzy.website/photos/</loc>
@@ -14,16 +32,10 @@
     <loc>https://zinzy.website/photos/2026-12-28-11-50-18/</loc>
     <lastmod>2026-12-28T12:04:52+00:00</lastmod>
   </url><url>
-    <loc>https://zinzy.website/posts/</loc>
-    <lastmod>2026-12-28T10:51:57+00:00</lastmod>
-  </url><url>
     <loc>https://zinzy.website/2026/12/27/week-52-of-2026-christmas-with-jews/</loc>
     <lastmod>2026-12-28T10:51:57+00:00</lastmod>
   </url><url>
     <loc>https://zinzy.website/2026/12/24/04/28/41/</loc>
-    <lastmod>2026-12-24T04:28:41+00:00</lastmod>
-  </url><url>
-    <loc>https://zinzy.website/notes/</loc>
     <lastmod>2026-12-24T04:28:41+00:00</lastmod>
   </url><url>
     <loc>https://zinzy.website/2026/12/18/week-51-of-2026/</loc>
@@ -140,10 +152,10 @@
     <loc>https://zinzy.website/2026/06/27/html-day-2026-amsterdam-edition/</loc>
     <lastmod>2026-06-27T07:17:10+01:00</lastmod>
   </url><url>
-    <loc>https://zinzy.website/now/</loc>
+    <loc>https://zinzy.website/now/2026/06/24/</loc>
     <lastmod>2026-06-24T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://zinzy.website/now/2026/06/24/</loc>
+    <loc>https://zinzy.website/now/</loc>
     <lastmod>2026-06-24T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://zinzy.website/photos/2026-05-16-06-29/</loc>
@@ -2069,9 +2081,9 @@
   </url><url>
     <loc>https://zinzy.website/garden/amsterdam/</loc>
   </url><url>
-    <loc>https://zinzy.website/garden/ajp/</loc>
+    <loc>https://zinzy.website/archive/</loc>
   </url><url>
-    <loc>https://zinzy.website/checklist/</loc>
+    <loc>https://zinzy.website/garden/ajp/</loc>
   </url><url>
     <loc>https://zinzy.website/colophon/</loc>
   </url><url>
@@ -2124,6 +2136,8 @@
     <loc>https://zinzy.website/music/</loc>
   </url><url>
     <loc>https://zinzy.website/nope/</loc>
+  </url><url>
+    <loc>https://zinzy.website/now/</loc>
   </url><url>
     <loc>https://zinzy.website/page/</loc>
   </url><url>

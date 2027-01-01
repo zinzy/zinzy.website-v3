@@ -1,6 +1,6 @@
 {{ define "main" }} {{ $posts := (where .Site.RegularPages "Type" "in" (slice
-"posts" "notes" "likes") ) }} {{ $sortedPosts := sort $posts "Date" "desc"}} {{
-$paginatePosts := .Paginate $sortedPosts 6 }}
+"posts" "notes" "likes" "photos") ) }} {{ $sortedPosts := sort $posts "Date" "desc"}} {{
+$paginatePosts := .Paginate $sortedPosts 6 }} 
 
 <article class="h-entry">
   <div class="intro">
@@ -12,11 +12,11 @@ $paginatePosts := .Paginate $sortedPosts 6 }}
         <article>
           <p> 
             <time class="dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
-              <a href="{{ .RelPermalink }}" class="u-url">{{ .Date.Format "Jan 2, 2006" }}</a>
+              {{ .Date.Format "Jan 2, 2006" }} <a href="{{ .RelPermalink }}" class="u-url">(permalink)</a>
             </time>
           </p>
           {{ if .Title }}
-          <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+          <h2>{{ .Title }}</h2>
           {{ else }}{{ end }}
 
           <content class="e-content">
@@ -76,6 +76,21 @@ $paginatePosts := .Paginate $sortedPosts 6 }}
                   markdownify}} {{ else }} {{.Params.likeOf}} {{ end }}
                 </a>
               </p>
+
+              {{ end }}
+
+
+
+
+
+
+              {{ if .Params.photo }}
+              {{ with index .Params.photo 0 }}
+                  {{ $photo := . }}
+                  <img src="{{ $photo.url }}" alt="{{ $photo.alt }}" loading="lazy" />
+
+                  <p class="alt">{{ $photo.alt }}</p>
+                {{ end }}
               {{ end }}
             </div>
 
