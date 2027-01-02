@@ -2,6 +2,7 @@
 {{ $posts = where $posts "Params.listenof" "eq" nil }}
 {{ $posts = where $posts "Params.readof" "eq" nil }}
 {{ $posts = where $posts "Params.watchof" "eq" nil }}
+{{ $posts = where $posts "Params.ingredient" "eq" nil }}
  {{ $sortedPosts := sort $posts "Date" "desc"}} {{
 $paginatePosts := .Paginate $sortedPosts 6 }} 
 

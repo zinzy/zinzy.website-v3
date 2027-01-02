@@ -3,6 +3,9 @@ html {
 }
 
 body {
+  /* color: green;
+  font-size: 20px; */
+  line-height: 1.5;
   margin: 20px 20px 0 20px;
   box-sizing: border-box;
   display: flex;
@@ -11,15 +14,17 @@ body {
   @media screen and (min-width: 600px) {
     margin: 50px auto 0 auto;
 
-    max-width: 400px;
+    max-width: 500px;
   }
   @media screen and (min-width: 1000px) {
     margin: 100px auto 0 auto;
   }
 }
 
-a:visited {
-  color: blue
+a {
+  &:visited {
+    color: blue;
+  }
 }
 
 img, video {
@@ -39,6 +44,16 @@ section, article, footer {
   margin-top: 50px;
   @media screen and (min-width: 1000px) {
     margin-top: 100px;
+  }
+}
+
+article {
+  ul {
+    padding: 0;
+    margin: 0;
+    list-style-position: outside;
+    li {
+    }
   }
 }
 
@@ -109,6 +124,11 @@ main {
 
     margin-left: calc(50% - 50vw + 50px);
   }
+  @media screen and (min-width: 1200px) {
+    width: calc(100vw - 200px);
+
+    margin-left: calc(50% - 50vw + 100px);
+  }
 }
 
 .gallery {
@@ -126,5 +146,68 @@ main {
     aspect-ratio: 1;
     -o-object-fit: cover;
        object-fit: cover;
+  }
+}
+
+.archive {
+  .year {
+    list-style: none;
+    margin:0 0 50px 0;
+    padding:0;
+    &:nth-child(odd) {
+      rotate: -1deg;
+    }
+    &:nth-child(even) {
+      rotate: 1deg;
+    }
+    .posts {
+      list-style: none;
+      margin: 0;
+      padding:0;
+      li {
+        border-top: 1px solid black;
+      }
+    }
+  }
+}
+
+.sitemap {
+  ul {
+    list-style: none;
+    margin: 0;
+    padding:0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+    @media screen and (min-width: 600px) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    @media screen and (min-width: 1200px) {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+    li {
+      &:nth-child(odd) {
+        rotate: -1deg;
+      }
+      &:nth-child(even) {
+        rotate: 1deg;
+      }
+      a {
+        display: block;
+        border: 1px solid black;
+        padding: 50px 20px;
+        text-align: center;
+      }
+      &:hover {
+        box-shadow: 0px 1px 0px 1px rgba(0,0,0,0.75);
+        &:nth-child(even) {
+          rotate: -1deg;
+        }
+        &:nth-child(odd) {
+          rotate: 1deg;
+        }
+      }
+    }
   }
 }
