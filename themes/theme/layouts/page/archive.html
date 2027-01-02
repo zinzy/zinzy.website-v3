@@ -7,14 +7,14 @@
   </header>
 
   <!-- {{ $postsDefault := where .Site.RegularPages "Type" "posts" }} -->
-  <div class="archive">
+  <section class="archive">
     {{ range (where .Site.RegularPages "Type" "in" (slice "posts")).GroupByDate
     "2006" }}
 
-    <ul>
-      <div>{{ .Key }}</div>
+    <ul class="year">
       <li>
-        <ul>
+        <div>{{ .Key }}</div>
+        <ul class="posts">
           {{ range .Pages }}
           <li>
             <!-- <span class="date">{{ .Date.Format (.Site.Params.dateFormat | default "January 2, 2006" ) }}</span> -->
@@ -26,9 +26,8 @@
         </ul>
       </li>
     </ul>
-
     {{ end }}
-  </div>
+  </section>
 
   <!-- 
     <ul>

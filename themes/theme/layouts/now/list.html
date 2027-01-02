@@ -5,20 +5,19 @@
     <h2>Now</h2>
     {{ .Content }}
   </header>
-  <!-- {{ $postsDefault := where .Site.RegularPages "Type" "posts" }} -->
-  <!-- 
-  {{ range (where .Site.RegularPages "Type" "now") }}
+  {{ $postsDefault := where .Site.RegularPages "Type" "posts" }} {{ range (where
+  .Site.RegularPages "Type" "now") }}
   <article>
-    <div>
+    <header>
       <time
         >{{ .Date | time.Format site.Params.theme_config.date_format_monthly
         }}</time
       >
-    </div>
+    </header>
 
     <content> {{ .Content }} </content>
   </article>
-  {{ end }} -->
+  {{ end }}
 
   <!-- 
     <ul>

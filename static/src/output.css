@@ -47,6 +47,16 @@ section, article, footer {
   }
 }
 
+article {
+  ul {
+    padding: 0;
+    margin: 0;
+    list-style-position: outside;
+    li {
+    }
+  }
+}
+
 .portraits {
   list-style: none;
   padding: 0;
@@ -140,8 +150,58 @@ main {
 }
 
 .archive {
-  list-style: none;
-  margin:0;
-  padding:0;
-  border: 1px solid black;
+  .year {
+    list-style: none;
+    margin:0 0 50px 0;
+    padding:0;
+    &:nth-child(odd) {
+      rotate: -1deg;
+    }
+    &:nth-child(even) {
+      rotate: 1deg;
+    }
+    .posts {
+      list-style: none;
+      margin: 0;
+      padding:0;
+      li {
+        border-top: 1px solid black;
+      }
+    }
+  }
+}
+
+.sitemap {
+  ul {
+    list-style: none;
+    margin: 0;
+    padding:0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+    li {
+      &:nth-child(odd) {
+        rotate: -1deg;
+      }
+      &:nth-child(even) {
+        rotate: 1deg;
+      }
+      a {
+        display: block;
+        border: 1px solid black;
+        padding: 50px 20px;
+        text-align: center;
+      }
+      &:hover {
+        box-shadow: 0px 1px 0px 1px rgba(0,0,0,0.75);
+        &:nth-child(even) {
+          rotate: -1deg;
+        }
+        &:nth-child(odd) {
+          rotate: 1deg;
+        }
+      }
+    }
+  }
 }
