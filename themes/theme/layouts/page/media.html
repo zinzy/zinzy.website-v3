@@ -5,7 +5,6 @@
     {{ $posts = $posts | append . }}
   {{ end }}
 {{ end }}
-{{ $paginatePosts := .Paginate $posts 6 }}
 
 <article class="h-entry">
   <div class="intro">
