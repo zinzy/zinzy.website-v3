@@ -5,11 +5,7 @@ draft: true
 description: "Things I (hope to) have on my site"
 ---
 
-A general to do list on things I want to do on this website:
-
-- [ ] Remove Tailwind
-
-This list was copied (and slightly adapted) from [Mike Sass' _Website Component Checklist_](https://shellsharks.com/notes/2023/08/15/website-component-checklist). I've added things I thought would be useful.
+A general to do list on things I want to do on this website. This list was copied (and slightly adapted) from [Mike Sass' _Website Component Checklist_](https://shellsharks.com/notes/2023/08/15/website-component-checklist). I've added things I thought would be useful.
 
 - [x] [Custom 404 page](/404.html)
 - [x] [88x31 button](/colophon#banner)
@@ -55,6 +51,7 @@ This list was copied (and slightly adapted) from [Mike Sass' _Website Component 
 - [ ] Privacy.txt
 - [ ] pubvendors.json
 - [ ] “Random” / “Surprise me” button
+- [ ] Remove Tailwind
 - [ ] ~~Resume page~~ ([Linkedin](https://www.linkedin.com/in/zinzy/))
 - [ ] Roadmap page
 - [ ] robots.txt
@@ -64,7 +61,7 @@ This list was copied (and slightly adapted) from [Mike Sass' _Website Component 
 - [ ] [Sitemap](/sitemap)
 - [ ] ~~Site Statistics~~ (read about [privacy](/colophon#privacy))
 - [ ] [Style guide page](/style)
-- [ ] Tags
+- [x] [Tags page](/tags)
 - [ ] TIL page
 - [ ] Uses page
 - [x] [Values page](/values)
@@ -72,7 +69,3 @@ This list was copied (and slightly adapted) from [Mike Sass' _Website Component 
 - [x] Webmention, send
 - [x] Webmention, receive
 - [x] Indie Webring
-
-A log of other things I've added
-
-- [x] Add imager dithering process, @done(2026-08-09)

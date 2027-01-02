@@ -4,6 +4,10 @@ layout: style
 description: Interface elements
 ---
 
+This website follows (most) brutalist web principles. These principles foreground the web as a medium, which I like. Below is an overview of what various text and visual elements look in the style of this website.
+
+---
+
 # Heading 1
 
 ## Heading 2

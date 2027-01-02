@@ -1,0 +1,54 @@
+{{ define "main" }} {{ partial "back_link.html" . }}
+{{ $posts := slice }}
+{{ range (where .Site.RegularPages "Type" "notes").ByDate.Reverse }}
+  {{ if or .Params.listenOf .Params.readOf .Params.watchOf }}
+    {{ $posts = $posts | append . }}
+  {{ end }}
+{{ end }}
+{{ $paginatePosts := .Paginate $posts 6 }}
+
+<article class="h-entry">
+  <div class="intro">
+    <h2>{{ .Title }}</h2>
+    <p>{{ .Content }}</p>
+    
+  </div>
+</article>
+<section> 
+    {{ range $posts }} 
+      <article>
+        <p> 
+          {{ if .Params.color }}
+              <div style="background-color: {{ .Params.color }}; width: 15px; height:10px; display:inline-block; margin-right: 10px;"></div>
+            {{ end }}
+            <time class="dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+              {{ .Date.Format "Jan 2, 2006" }} <a href="{{ .RelPermalink }}" class="u-url">(permalink)</a>
+            </time>
+          </p>
+{{ $readLabels := dict "to-read" "Want to read" "reading" "Currently reading" "finished" "Read" }}
+{{ $label := "" }}
+{{ $item := "" }}
+{{ if .Params.readOf }}
+  {{ $item = .Params.readOf }}
+  {{ $label = index $readLabels (.Params.readStatus | default "finished") | default "Read" }}
+{{ else if .Params.watchOf }}
+  {{ $item = .Params.watchOf }}
+  {{ $label = "Watched" }}
+{{ else if .Params.listenOf }}
+  {{ $item = .Params.listenOf }}
+  {{ $label = "Listened to" }}
+{{ end }}
+
+{{ with $item }}
+  <p>
+    {{ $label }}
+    {{ if .url }}<a href="{{ .url }}"><cite>{{ .name }}</cite></a>{{ else }}<cite>{{ .name }}</cite>{{ end }}
+    {{ with .author }}by {{ . }}{{ end }}
+  </p>
+{{ end }}
+
+            {{- partial "content_wikified" . -}} 
+          </article>
+    {{ end }} 
+</section>
+{{ end }}

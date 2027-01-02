@@ -1,5 +1,8 @@
-{{ define "main" }} {{ $posts := (where .Site.RegularPages "Type" "in" (slice
-"posts" "notes" "likes" "photos") ) }} {{ $sortedPosts := sort $posts "Date" "desc"}} {{
+{{ define "main" }} {{ $posts := where .Site.RegularPages "Type" "in" (slice "posts" "notes" "likes" "photos") }}
+{{ $posts = where $posts "Params.listenof" "eq" nil }}
+{{ $posts = where $posts "Params.readof" "eq" nil }}
+{{ $posts = where $posts "Params.watchof" "eq" nil }}
+ {{ $sortedPosts := sort $posts "Date" "desc"}} {{
 $paginatePosts := .Paginate $sortedPosts 6 }} 
 
 <article class="h-entry">
@@ -11,13 +14,20 @@ $paginatePosts := .Paginate $sortedPosts 6 }}
       {{ range $paginatePosts.Pages }} 
         <article>
           <p> 
+            {{ if .Params.color }}
+              <div style="background-color: {{ .Params.color }}; width: 15px; height:10px; display:inline-block; margin-right: 10px;"></div>
+            {{ end }}
             <time class="dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
               {{ .Date.Format "Jan 2, 2006" }} <a href="{{ .RelPermalink }}" class="u-url">(permalink)</a>
             </time>
           </p>
           {{ if .Title }}
           <h2>{{ .Title }}</h2>
-          {{ else }}{{ end }}
+          {{ end }}
+
+
+
+
 
           <content class="e-content">
             <div>
@@ -81,7 +91,11 @@ $paginatePosts := .Paginate $sortedPosts 6 }}
 
 
 
-
+              {{ if .Params.readStatus }}
+                <p>{{ .Params.readStatus }} 
+                  {{ .Params.readOf.name }} by {{ .Params.readOf.author }}
+                </p>
+              {{ end }}
 
 
               {{ if .Params.photo }}

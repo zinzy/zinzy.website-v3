@@ -1,0 +1,13 @@
+{{ $readLabels := dict "to-read" `Want to read` "reading" `Currently reading`
+"finished" "Read" }} {{ $label := "" }} {{ $item := "" }} {{ if .Params.readOf
+}} {{ $item = .Params.readOf }} {{ $label = index $readLabels
+(.Params.readStatus | default "finished") | default "Read" }} {{ else if
+.Params.watchOf }} {{ $item = .Params.watchOf }} {{ $label = "Watched" }} {{
+else if .Params.listenOf }} {{ $item = .Params.listenOf }} {{ $label = `Listened
+to` }} {{ end }} {{ with $item }}
+<p>
+  {{ $label }} {{ if .url }}<a href="{{ .url }}"><cite>{{ .name }}</cite></a
+  >{{ else }}<cite>{{ .name }}</cite>{{ end }} {{ with .author }}by {{ . }}{{
+  end }}
+</p>
+{{ end }}

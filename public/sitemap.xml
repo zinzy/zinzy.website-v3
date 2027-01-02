@@ -2,8 +2,35 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://zinzy.website/2027/01/02/09/37/07/</loc>
+    <lastmod>2027-01-02T10:40:15+00:00</lastmod>
+  </url><url>
     <loc>https://zinzy.website/</loc>
-    <lastmod>2026-12-31T08:08:03+00:00</lastmod>
+    <lastmod>2027-01-02T10:46:09+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/notes/</loc>
+    <lastmod>2027-01-02T10:46:09+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/2027/01/02/09/33/23/</loc>
+    <lastmod>2027-01-02T10:40:28+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/2027/01/02/09/29/33/</loc>
+    <lastmod>2027-01-02T10:46:09+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/tags/altruism/</loc>
+    <lastmod>2027-01-02T10:46:09+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/tags/</loc>
+    <lastmod>2027-01-02T10:46:09+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/tags/tv-shows/</loc>
+    <lastmod>2027-01-02T10:46:09+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/tags/virtue-signalling/</loc>
+    <lastmod>2027-01-02T10:46:09+00:00</lastmod>
+  </url><url>
+    <loc>https://zinzy.website/2027/01/02/09/22/50/</loc>
+    <lastmod>2027-01-02T09:22:50+00:00</lastmod>
   </url><url>
     <loc>https://zinzy.website/posts/</loc>
     <lastmod>2026-12-31T08:08:03+00:00</lastmod>
@@ -12,9 +39,6 @@
     <lastmod>2026-12-31T08:08:03+00:00</lastmod>
   </url><url>
     <loc>https://zinzy.website/2026/12/30/20/22/52/</loc>
-    <lastmod>2026-12-30T20:22:52+00:00</lastmod>
-  </url><url>
-    <loc>https://zinzy.website/notes/</loc>
     <lastmod>2026-12-30T20:22:52+00:00</lastmod>
   </url><url>
     <loc>https://zinzy.website/2026/12/30/05/35/03/</loc>
@@ -105,9 +129,6 @@
     <lastmod>2026-08-08T19:08:30+02:00</lastmod>
   </url><url>
     <loc>https://zinzy.website/tags/indieweb/</loc>
-    <lastmod>2026-08-08T19:08:30+02:00</lastmod>
-  </url><url>
-    <loc>https://zinzy.website/tags/</loc>
     <lastmod>2026-08-08T19:08:30+02:00</lastmod>
   </url><url>
     <loc>https://zinzy.website/2026/08/08/that-was-html-day-2026-amsterdam-edition/</loc>
@@ -2120,6 +2141,8 @@
     <loc>https://zinzy.website/interests/</loc>
   </url><url>
     <loc>https://zinzy.website/links/</loc>
+  </url><url>
+    <loc>https://zinzy.website/media/</loc>
   </url><url>
     <loc>https://zinzy.website/garden/miracle-morning/</loc>
   </url><url>

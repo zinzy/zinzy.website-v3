@@ -4,11 +4,15 @@
   <article class="h-entry">
     <header>
     {{ if not (eq .Type "page")  }}
-        <p><time class="dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+        <p>     {{ if .Params.color }}
+              <div style="background-color: {{ .Params.color }}; width: 15px; height:10px; display:inline-block; margin-right: 10px;"></div>
+            {{ end }}<time class="dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
               {{ .Date.Format "Jan 2, 2006" }}
             </time></p>
     {{ end }}
     <h2>{{ .Title }}</h2>
+
+ {{ partial "media-label.html" . }}
     </header>
 
     {{ if .Params.callout }}
@@ -128,8 +132,8 @@
 
   {{ with .GetTerms "tags" }}
   <section>
-    <h3>More about</h3>
-    <ul class="grid">
+    <ul class="tags">
+    Filed under:
       {{ range . }}
       <li>
         <a href="{{ .RelPermalink }}">

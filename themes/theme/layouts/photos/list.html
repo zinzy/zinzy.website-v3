@@ -3,23 +3,17 @@
 
 <article class="h-entry">
   <div class="intro">
+    <h2>{{ .Title }}</h2>
     <p>{{ .Content }}</p>
   </div>
 </article>
-<section class="photo-gallery"> 
-    {{ range $photos }} {{ $photo := index .Params.photo 0 }} 
-          <article>
-            <p> 
-            <time class="dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
-              <a href="{{ .RelPermalink }}" class="u-url">{{ .Date.Format "Jan 2, 2006" }}</a>
-            </time>
-          </p>
-      <a href="{{ .RelPermalink }}">
-        <img src="{{ $photo.url }}" alt="{{ $photo.alt }}" loading="lazy" />
-      </a>
-
-            {{- partial "content_wikified" . -}} 
-          </article>
-    {{ end }} 
+<section class="full-width gallery">
+  {{ range $photos }} {{ $photo := index .Params.photo 0 }}
+  <div>
+    <a href="{{ .RelPermalink }}">
+      <img src="{{ $photo.url }}" alt="{{ $photo.alt }}" loading="lazy" />
+    </a>
+  </div>
+  {{ end }}
 </section>
 {{ end }}

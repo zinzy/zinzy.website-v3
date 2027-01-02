@@ -1,5 +1,4 @@
 ---
 title: "Photos"
+layout: photos
 ---
-
-Visual slices of life

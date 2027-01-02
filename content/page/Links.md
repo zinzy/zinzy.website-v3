@@ -3,15 +3,35 @@ title: Links
 description: "Websites I like and follow"
 ---
 
+Hyperlinks, their existence and absence, are what make the Internet such a wonderful place. Without telling anything it's there, a web page can [exist quietly](https://memory.elliott.computer/posting-quietly/) for a very long time.
+
+This page highlights a few favorite personal websites that I [follow](/follow) through RSS, and lists great websites that aren't a part of my RSS reader (either because they don't have an RSS feed, or because I've chosen not to include it in my reader).
+
+You are welcome to view (and download) my public RSS feed on [rss.zinzy.website](https://rss.zinzy.website/).
+
 ### Five personal websites I love
 
 If I'm honest, what I love most about personal websites are the unassuming, reflective, open, friendly, personal accounts of someone's life. No yelling at the news, no in-crowd blogging shop talk, no gadget unboxing, no productivity tips, just _life_. Here are five websites that excel at this, in my opinion.
 
-- [Lou Plummer](https://louplummer.lol/) never fails to get my attention. Whether it's his friendly tone of voice, posture of gratitude, and the happiness that comes with looking back at decades of personal growth and building relationships, I always leave his writing with something to think about.
-- [Elliott Cost](https://www.elliott.computer), to me, is one of the coolest people on the Internet. From [Gossip's Web](https://gossipsweb.net/) to [Diagram Website](https://diagram.website/), I love the scavenger hunt that are his website and online work.
-- [Barry Frost](https://barryfrost.com/) makes a lovely site, and writes beautifully, too. If I was the boss of the world, social media would just be content like his unpretentious week notes, simple snapshots, and family life updates.
-- [Piper Haywood](https://piperhaywood.com/)'s content strategy has been most influential on my own. Her title-free updates, beautiful photographs, and all sorts of ephemera remind me of the blogging days of yesteryear.
-- [Ben Borgers](https://benborgers.com/) has been very successful at keeping his blog personal as he made his way through a career in technology, interning at internationally-known companies. I love his positive outlook, student-focused side projects, and website redesigns.
+#### [Lou Plummer](https://louplummer.lol/)
+
+Lou never fails to get my attention. Whether it's his friendly tone of voice, posture of gratitude, and the happiness that comes with looking back at decades of personal growth and building relationships, I always leave his writing with something to think about.
+
+#### [Elliott Cost](https://www.elliott.computer)
+
+To me, Elliott is one of the coolest people on the Internet. From [Gossip's Web](https://gossipsweb.net/) to [Diagram Website](https://diagram.website/), I love the scavenger hunt that are his website and online work.
+
+#### [Barry Frost](https://barryfrost.com/)
+
+Barry makes a lovely site, and writes beautifully, too. If I was the boss of the world, social media would just be content like his unpretentious week notes, simple snapshots, and family life updates.
+
+#### [Piper Haywood](https://piperhaywood.com/)
+
+Piper's content strategy has been most influential on my own. Her title-free updates, beautiful photographs, and all sorts of ephemera remind me of the blogging days of yesteryear.
+
+#### [Ben Borgers](https://benborgers.com/)
+
+Ben has been very successful at keeping his blog personal as he made his way through a career in technology, interning at internationally-known companies. I love his positive outlook, student-focused side projects, and website redesigns.
 
 ---
 
@@ -28,10 +48,18 @@ If I'm honest, what I love most about personal websites are the unassuming, refl
 - [Patrick "Pickles" Weston](http://patrickfweston.com): My brother in Jesus, Pickles, as we lovingly call him, is a delightful human being, a dear friend, and at one point a very committed leadership team mate.
 - [Rounak Vyas](https://rounakvyas.me/): Rounak is one of those people at the office who never fail to put a smile on my face. We run the IndieWeb club together.
 
+### Websites I miss
+
+- http://www.makinghappy.com
+- smudo.org
+
 ---
 
-### Personal websites I like
+### People I follow
 
+### Websites I like to visit
+
+- [Richard Stallman](https://stallman.org)
 - [47nil](https://47nil.com/)
 - [Aaron Swartz](http://www.aaronsw.com/)
 - [Adam Morse](https://mrmrs.cc)

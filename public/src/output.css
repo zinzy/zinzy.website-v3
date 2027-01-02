@@ -1,0 +1,130 @@
+html {
+  /* overflow-x: clip; */
+}
+
+body {
+  margin: 20px 20px 0 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100dvh - 100px);
+  @media screen and (min-width: 600px) {
+    margin: 50px auto 0 auto;
+
+    max-width: 400px;
+  }
+  @media screen and (min-width: 1000px) {
+    margin: 100px auto 0 auto;
+  }
+}
+
+a:visited {
+  color: blue
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+.metadata {
+  background-color: var(--post-color, black);
+}
+
+.hidden {
+  display: none !important;
+}
+
+section, article, footer {
+  margin-top: 50px;
+  @media screen and (min-width: 1000px) {
+    margin-top: 100px;
+  }
+}
+
+.portraits {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.alt {
+  font-style: italic;
+  font-size: 0.8rem;
+}
+
+.tags {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  li {
+    display: inline;
+    margin: 0;
+    padding: 0;
+    &::after {
+      content: ",";
+    }
+    &:last-child::after {
+      content: "";
+    }
+  }
+}
+
+blockquote {
+  background: lightgoldenrodyellow;
+  padding: 1rem;
+  margin: 0;
+  &::before {
+    content: "“";
+  }
+  p:last-child {
+    margin: 0;
+    padding: 0;
+  }
+}
+
+main {
+  margin-bottom: 100px;
+}
+
+#footer {
+  background-color: var(--footer-color, #fff);
+  height: 50px;
+  margin-top: auto;
+  /* margin-top:100px; */
+  text-align: right;
+  padding-right: 20px;
+  line-height: 50px;
+}
+
+.full-width {
+  width: calc(100vw - 40px);
+  margin-left: calc(50% - 50vw + 20px);
+  @media screen and (min-width: 600px) {
+    width: calc(100vw - 100px);
+
+    margin-left: calc(50% - 50vw + 50px);
+  }
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0px;
+  align-items: stretch;
+  @media screen and (min-width: 600px) {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+}
